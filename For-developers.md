@@ -15,7 +15,7 @@
 | gfortran | 13.2.0 | Yes |  |  | `-fcoarray=single` |
 | nagfor |  |  |  |  |  |
 | ftn (cray) |  |  |  |  |  |
-| nvfortran |  |  |  |  |  |
+| nvfortran |  |  | Can't build dependencies which use parallel fortran features |  |  |
 | llvm flang |  | Com - CT | Can't build dependencies which use parallel fortran features (first one it hits is `this_image` call) |  |  |
-| lfortran |  |  |  |  |  |
+| lfortran |  |  | Can't build dependencies which use parallel fortran features |  |  |
 | ifort |  |  |  |  |  |
