@@ -10,7 +10,7 @@
 
 |  inference-engine  | Version #  | Compiles? | Issue          | Link to Github issue or bug tracker | Notes |
 | ----------- | ---------- | --------- | -------------- | ----------------------------------- | ----- |
-| ifx |  |  |  |  |  |
+| ifx | 2024.0.0 20231017 |  |  |  | testing using headroom at NIC |
 | gfortran | 12 (something) | Com - RT | | |  |
 | gfortran | 13.2.0 | Yes |  |  | `-fcoarray=single` |
 | nagfor |  |  |  |  |  |
