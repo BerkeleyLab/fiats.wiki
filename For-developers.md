@@ -10,7 +10,6 @@
 
 |  inference-engine  | Version #  | Compiles? | Issue          | Link to Github issue or bug tracker | Notes |
 | ----------- | ---------- | --------- | -------------- | ----------------------------------- | ----- |
-| ifort |  |  |  |  |  |
 | ifx |  |  |  |  |  |
 | gfortran | 12 (something) | Com - RT | | |  |
 | gfortran | 13.2.0 | Yes |  |  | `-fcoarray=single` |
@@ -19,3 +18,4 @@
 | nvfortran |  |  |  |  |  |
 | llvm flang |  | Com - CT | Can't build dependencies which use parallel fortran features (first one it hits is `this_image` call) |  |  |
 | lfortran |  |  |  |  |  |
+| ifort |  |  |  |  |  |
